@@ -38,7 +38,14 @@ def download_file(url: str, dest: Path) -> None:
 def extract_archive(archive: Path, out_dir: Path) -> None:
     print(f"[extract] Extracting {archive.name} -> {out_dir} ...", flush=True)
     with tarfile.open(archive, "r:*") as tf:
-        tf.extractall(path=out_dir)
+        members = [
+            m for m in tf.getmembers()
+            if not Path(m.name).name.startswith("._") and m.name != ".DS_Store"
+        ]
+        try:
+            tf.extractall(path=out_dir, members=members, filter="data")
+        except TypeError:
+            tf.extractall(path=out_dir, members=members)
 
 
 def main() -> None:
