@@ -1,0 +1,234 @@
+{
+  "n": 4113,
+  "n_fp": 129,
+  "n_fn": 149,
+  "fpr": 0.041346153846153845,
+  "fnr": 0.1500503524672709,
+  "fp_by_lang": {
+    "ru": 68,
+    "en": 60,
+    "other": 1
+  },
+  "fn_by_generator": {
+    "DeepSeek-V4-Flash-0731": 58,
+    "Qwen3.5-122B-A10B-FP8-fix": 44,
+    "Qwen2-72B-Instruct": 22,
+    "Mistral-7B-Instruct-v0.3": 17,
+    "Llama-3.1-70B-Instruct": 8
+  },
+  "fn_by_lang": {
+    "en": 102,
+    "ru": 38,
+    "other": 9
+  },
+  "fp_length_median": 2286.0,
+  "fn_length_median": 2189.0,
+  "top_fp_examples": [
+    {
+      "id": "f78dd5e2b675ef98",
+      "lang": "ru",
+      "length": 1430,
+      "url": "https://helpx.adobe.com/ru/premiere-rush/get-started.html",
+      "score": 4.2024,
+      "excerpt": "Выполните перечисленные ниже действия, чтобы настроить и начать использовать программное обеспечение Adobe Premiere Rush.   Нажмите кнопку **Загрузить** ниже, чтобы начать загрузку Premiere Rush. Следуя инструкциям на экране, выполните вход и запустите установку.  Ваш идентификатор Adobe ID — это адрес электронной почты, который вы использовали при первом запуске ознакомительной версии или при покупке приложения или подписки Adobe. Найдите решени"
+    },
+    {
+      "id": "0b1deea9784ae398",
+      "lang": "ru",
+      "length": 3811,
+      "url": "http://www.wday.ru/dom-eda/soh/chto-mojno-prigotovit-iz-sparji/",
+      "score": 3.722,
+      "excerpt": "# Что можно приготовить из спаржи?  Аспарагус, более известный как спаржа, – признанный деликатес. Наиболее доступна спаржа в период с мая по июль, когда к вашим услугам молодые нежные побеги с пикантным отчетливым вкусом. Из спаржи готовят множество различных блюд, ведь побеги можно варить, запекать, жарить и грилировать.   Как готовить спаржу  Как готовить блюда из спаржи: видеорецепт  ## Как подготовить спаржу  Перед тем как начать готовить св"
+    },
+    {
+      "id": "56391b31329259b0",
+      "lang": "ru",
+      "length": 1746,
+      "url": "https://businessviews.com.ua/ru/tech/id/information-must-be-free-poluchaem-dostup-k-sajtu-cherez-vsp",
+      "score": 3.606,
+      "excerpt": "# Information must be free. Получаем доступ к сайту через всплывающие окна  Information must be free. Получаем доступ к сайту через всплывающие окна  ### Стремление компаний заполучить платных подписчиков понятно. Но как читателей, нас раздражает невозможность получить доступ к тексту - тем более, если он \"просвечивает\" сквозь всплывающее окно с требованием зарегистрироваться и оплатить подписку.  Некоторые компании до сих пор не поняли, что подо"
+    },
+    {
+      "id": "8aac663aa4f56723",
+      "lang": "ru",
+      "length": 2776,
+      "url": "https://copracticum.com/blog/795917",
+      "score": 3.5861,
+      "excerpt": "# Выбираю главное  Все больше убеждаюсь, что коучинг (самокоучинг) и тайм-менеджмент идут рука об руку. Когда строишь свою коучинговую практику, приобретаешь новые знания и навыки, раскрываешь свой потенциал — профессиональный и творческий, важна гибкая персональная система поддержки. Как внешняя, так и внутренняя.   Тема вебинара «Философия тайм-менеджмента и коучинг: выбираю главное» появилась после прочтения статьи Ирины Лаврентьевой «Чему уде"
+    },
+    {
+      "id": "e0ffa17e364ac72e",
+      "lang": "ru",
+      "length": 1511,
+      "url": "https://agentika.com/ru/encyclopedia/1bf53fe2-14ff-4893-9a9d-f78b985ac6ac/places/root/4aba62bc-0f01-",
+      "score": 3.4038,
+      "excerpt": "#  Национальная библиотека Израиля   ### Описание  История Национальной библиотеки Израиля неразрывно связана с Еврейским университетом, ведь она была основана с ним одновременно, в качестве основного учебного фонда, еще в 1892 году. Естественно, что с тех пор она всегда размещалась на территории университета.       Постепенно библиотека стала располагать крупнейшим в мире собранием книг на иврите. Также здесь хранится большое количество редких и"
+    },
+    {
+      "id": "cf8e0d9feda51d86",
+      "lang": "en",
+      "length": 1289,
+      "url": "http://www.pravdareport.com/news/russia/economics/06-12-2002/18837-0/",
+      "score": 3.3318,
+      "excerpt": "#  Russia and South Korea discuss cooperation in energy sector  Russia is interested in South Korean investments in the exploration of resources of the Eastern Siberia and Far Eastern regions, Russian Deputy Energy Minister Valentin Shelepov declared in Moscow at a meeting of the Russian-South Korean committee for cooperation in the sphere of energy and natural resources. The Korean delegation was headed by the Korean Deputy Minister of Commerce,"
+    },
+    {
+      "id": "5e4c0a8bcdb1825e",
+      "lang": "ru",
+      "length": 1577,
+      "url": "http://itk.kz/ru/arkhiv-sajta/arkhiv-novostej-it-v-mire/7-russkij-yazyk/it-v-mire/6146-25-06-2018-it",
+      "score": 3.3192,
+      "excerpt": "### Новости КАИТК одной строкой  丨05**февраля** Ассоциация участвует в разработке Национальной системы квалификаций  丨**29 января** прошло заседание Совета Ассоциации, на котором обсуждались вопросы проведения форума «Цифровая Армия» и была приняты в ряды Ассоциации компания «G1 Software Kazakhstan»;  丨**14 января** Руководство Ассоциации приняло участие в совещании по подготовке проведения дня Цифровой Армии , который пройдет в Astana Hub в нача"
+    },
+    {
+      "id": "3f54667b72ae27c5",
+      "lang": "ru",
+      "length": 3025,
+      "url": "http://www.ekranka.ru/actor/158/",
+      "score": 3.0364,
+      "excerpt": "|  |   # Киллиан Мёрфи / Cillian Murphy  |  Мёрфи, Киллиан |  **Дата и место рождения:** 25 мая 1976, Дуглас, Ирландия. **Награды:**   **2007** — лучшее исполнение главной мужской роли — Завтрак на Плутоне (Irish Film and Television Awards)      **2002** — лучший актёр — Диско-свиньи (Ourense Independent Film Festival)      Номинировался на разные призы и премии (включая \"Золотой глобус\") за 6 разных своих ролей.. **Интересные факты биографии:** "
+    },
+    {
+      "id": "9e1b07cacf3d2ad9",
+      "lang": "ru",
+      "length": 1375,
+      "url": "http://antropatologiya.ru/xronika/svodka-proisshestvii/bylo-zaversheno-rassledovaniya-otnositel-no-d",
+      "score": 2.8066,
+      "excerpt": "##  Было завершено расследования относительно дела главы \"Технобанка\"  По данному делу проходит Владислав Коцаренко, который был председателем наблюдательского совета \"Технобанка\" и еще другие лица. Согласно информации, финансистов обвиняют в совершении преступлений, которые были предусмотрены статьями Уголовного кодекса. То есть, они совершали кражи, злоупотребляя своим служебным положением, также осуществляли незаконную предпринимательскую деят"
+    },
+    {
+      "id": "f1ef1e0aa9bbf1da",
+      "lang": "ru",
+      "length": 1655,
+      "url": "http://winsecurity.ru/news/92360.html",
+      "score": 2.5743,
+      "excerpt": "|  |   # Сканнер здоровья ИТ среды Microsoft      ---      08.07.2009   Сканнер здоровья ИТ среды Microsoft IT Environment Health Scanner представляет собой диагностический инструмент, созданный для администраторов малых и средних сетей (рекомендуется до 20 серверов и до 500 клиентских машин), которые хотят оценить общее состояние здоровья своей сетевой инфраструктуры. Инструмент определяет общие проблемы, которые могут препятствовать нормальному"
+    },
+    {
+      "id": "b0d57c357c62e2d1",
+      "lang": "ru",
+      "length": 3526,
+      "url": "http://appvisor.ru/post/review/mobilnye-prilozheniya-dlya-zdorovogo-obraza-zhizni/",
+      "score": 2.5066,
+      "excerpt": "# Мобильные приложения для здорового образа жизни  Sleep Time Alarm Clock  Многие, наверное, замечали, что иногда для того, чтобы проснуться, чувствуя себя хорошо отдохнувшим, может не хватить и девяти часов. Иногда же, проспав всего часов пять, можно с самого утра и далее на протяжении всего дня чувствовать себя бодрым. Оказывается, все зависит от того, в какой фазе сна вы проснулись — медленной или быстрой. Быстрая фаза длится всего 20 минут, ч"
+    },
+    {
+      "id": "c3e83bd2acec88fa",
+      "lang": "ru",
+      "length": 2122,
+      "url": "http://miroteli.ru/Geympley/pillars-of-eternity-konsolnie-komandi",
+      "score": 2.4956,
+      "excerpt": "# Pillars of Eternity Консольные Команды  Игровая индустрия за неделю. 30 марта – 5 апреля 2015 года  Блоги Pillars of Eternity II: Deadfire - блоги геймеров, игровые  Представители Activision сообщили, что суммарные продажи серии Call of Duty превысили 175 млн копий. Для наглядности издательство привело такой пример: если бы все копии игры продавались равномерно с момента релиза первой части в 2003 году, то это бы происходило раз в две секунды. "
+    }
+  ],
+  "top_fn_examples": [
+    {
+      "id": "146306c3ad018ca0",
+      "generator": "Mistral-7B-Instruct-v0.3",
+      "lang": "en",
+      "length": 786,
+      "url": "https://ambox.ru/tag/ford-mustang-giugiaro-concept/",
+      "score": -4.7629,
+      "excerpt": "1. Ford Mustang Giugiaro Concept - Premiere 2007    ### Ford Mustang Giugiaro Concept - Debut 2007  2. Pages of History Lotus Esprit: Unusual British Sportscoupe    ### The Unusual British Sportscoupe: Pages of History Lotus Esprit  3. Premiere BMW X3: Change of Generation    ### Debut of BMW X3: Third Generation  4. When Will Gasoline Run Out...    ### The Looming Gasoline Shortage...  5. Thirst for Speed    ### The Allure of Speed...  6. Debuta"
+    },
+    {
+      "id": "bd4c321eb8746815",
+      "generator": "DeepSeek-V4-Flash-0731",
+      "lang": "en",
+      "length": 4911,
+      "url": "https://spb.postupi.online/vuz/gornyj-universitet/podrazdeleniya/fakultety/",
+      "score": -3.9854,
+      "excerpt": "# Faculties of Mining University  ## All Faculties of St. Petersburg Mining University    * from **260,000** / year Electromechanical Faculty  FacultySt. PetersburgState  ## Electromechanical Faculty  Fields of study: mining engineering; electric power and electrical engineering and 10 more fields  Average passing score for budget 2020 from **66.7** points budget  Average passing score for paid 2020 from **51.7** points paid  Budget places 2020 *"
+    },
+    {
+      "id": "e49da644ad22ae9a",
+      "generator": "DeepSeek-V4-Flash-0731",
+      "lang": "en",
+      "length": 6247,
+      "url": "http://roadstarclinic.com/component/option,com_fireboard/Itemid,187/func,view/catid,14/id,364495/",
+      "score": -3.9406,
+      "excerpt": "|  #364493   ---   billd (User)    Platinum Boarder  **Posts: 1107** |  graphgraph   ---      User Offline Click here to see the profile of this user    Gender: MaleLocation: Linden, MichiganBirthdate: 1948-00-00  |  Scarry!!!  4 Years, 10 Months ago |    ---|---   This information was taken from a State Police website. It highlights how new technologies bring fresh dangers every day, which is why many of us avoid or refuse to use platforms like "
+    },
+    {
+      "id": "cb6da1868da3ebc6",
+      "generator": "DeepSeek-V4-Flash-0731",
+      "lang": "en",
+      "length": 2790,
+      "url": "https://news.engin.umich.edu/category/dept/me/page/6/",
+      "score": -3.9041,
+      "excerpt": "### Mechanical Engineering  Rack fitted with steel rods  #### Boosting steel and aluminum recycling could reduce import needs without triggering tariffs  |Medium Read  Mechanical Engineering logo  #### Peter K. Schoenfeld Scholarship Fund established  This endowment will offer financial aid based on need to undergraduates in the Mechanical Engineering department who live in Michigan.|Short Read  two self-driving shuttles parked on the roadside  #"
+    },
+    {
+      "id": "bfd74284f520dbfb",
+      "generator": "Mistral-7B-Instruct-v0.3",
+      "lang": "en",
+      "length": 1891,
+      "url": "https://www.hotcourses.ru/study/training-degrees/victoria/computer-science-courses/loc/2/cgory/e1-3/",
+      "score": -3.7758,
+      "excerpt": "Top Universities in Victoria, Australia for Computer Science =============================================================  La Trobe University --------------------  * Australia * **The Times** Ranking: 301 * Computer Science: View Programs (34)  Victoria University --------------------  * Australia * **The Times** Ranking: 301 * English Courses Available * Computer Science: View Programs (3)  Melbourne Polytechnic ----------------------  * Austr"
+    },
+    {
+      "id": "9bbe4ea6c0d464e6",
+      "generator": "DeepSeek-V4-Flash-0731",
+      "lang": "ru",
+      "length": 1073,
+      "url": "http://skazka8.ucoz.net/index/quot_znajka_quot_srednjaja_gruppa/0-36",
+      "score": -3.7049,
+      "excerpt": "### **Муниципальное бюджетное дошкольное образовательное учреждение \"Детский сад комбинированного вида №8 \"Сказка\"\" города Гурьевска**      ---   |  |  _**\"Знайка\"**_ _**2 Подготовительная группа**_ **воспитатели** Я осознаю, что мой труд не напрасен, я – воспитатель и этим горжусь. Наш девиз:«Пришла в детский сад – улыбнись на пороге! Все, что ты отдаешь, получаешь в итоге!» Горбунова Наталья Генриховна образование педагогическое средне-специаль"
+    },
+    {
+      "id": "800e2144ad8e4956",
+      "generator": "DeepSeek-V4-Flash-0731",
+      "lang": "en",
+      "length": 2017,
+      "url": "https://www.payscale.com/research/MX/Job=Software_Developer/Salary/8aa428b2/Entry-Level-SQL",
+      "score": -3.4667,
+      "excerpt": "# Entry-Level Software Developer with SQL Skills Salary (Mexico)  In Mexico, a junior software developer who knows SQL typically earns an average yearly income of MXN 173,781.  MXN 66,000 - MXN 336,000   MXN 66K   MXN 140K   MXN 170K   MXN 260K   MXN 340K   MEDIAN: MXN 173,781   10%   25%   50%   75%   90%   |  Range  |  MXN 0MXN 352K   ---|---|--- **Salary** |  MXN 66,000 - MXN 336,000  |    **Bonus** |  MXN 0.00 - MXN 61,584  |    **Total Pay(?"
+    },
+    {
+      "id": "9e52b65c9dc0158a",
+      "generator": "Qwen2-72B-Instruct",
+      "lang": "en",
+      "length": 8878,
+      "url": "https://reposcope.com/man/ru/2/setns",
+      "score": -3.3604,
+      "excerpt": "# setns(2) - English  ## NAME  setns - reassociates a thread with a namespace  ## OVERVIEW      **#define _GNU_SOURCE**             /* See feature_test_macros(7) */     **#include <sched.h>**          **int setns(int* _fd_*, int* _nstype_*);**       ## DESCRIPTION  The file descriptor specified, referring to a namespace, is reassociated in the calling thread with this namespace.  The argument _fd_ represents a file descriptor referring to one of "
+    },
+    {
+      "id": "2a91ae27bd06c8b5",
+      "generator": "DeepSeek-V4-Flash-0731",
+      "lang": "en",
+      "length": 665,
+      "url": "https://qna.habr.com/q/434501",
+      "score": -3.2991,
+      "excerpt": "# OpenCart import to local server?  I recently started learning this CMS. Then I got an order with this CMS, quite simple, but I'm stuck on the most basic thing - how to transfer a site on OpenCart to a local server? I found some tips online, but none of them work.   1\\. Import the database from the host to the local server;   2\\. Fully download the site from the host and upload it locally;   3\\. Edit the CMS configs   \\--------------------   In "
+    },
+    {
+      "id": "ad581ae662f0cb99",
+      "generator": "DeepSeek-V4-Flash-0731",
+      "lang": "en",
+      "length": 13250,
+      "url": "http://shu.com.ua/threads/xarkovaehro-kupi-1-2-v-podaro-siera-disnej-20-40-tojsrus-6pm-amazon-prajm-",
+      "score": -3.1438,
+      "excerpt": "# KharkovAero buy 1-2 as a gift! Sierra! Disney-20,-40%!! Toys'R'Us! 6pm! Amazon PRIME! Gimboree! 6pm! Old Navy!    1. Gulya  ###  Gulya _Academic degree ShU_  Posts:     6,638  Likes:     861  Points:     756  > Larsen said: ↑ > >> Hello, didn't you redeem 6pm? What are the terms? >>  >> Click to expand... >  > I can buy, there's no discount coupon, for what amount?  Gulya, 27 Mar 2014  #251    2. Larsen  ###  Larsen _Academic degree ShU_  Posts"
+    },
+    {
+      "id": "32601275fa89243d",
+      "generator": "Qwen2-72B-Instruct",
+      "lang": "en",
+      "length": 677,
+      "url": "http://www.karinakudinova.ru/2017/02/",
+      "score": -3.135,
+      "excerpt": "## The Magnificent Seven Best Dresses of the 2017 Oscar Ceremony  ## What's in My Dior Makeup Bag  ## Greeting Spring in Red  ## Which Cosmetics to Order from Russia  ## Winter Orders from Sephora  ## The Cherry Orchard Theatre Production | ACT theatre  ## Invisible Braces Invisalign  Welcome to the pages of my blog! My name is **Karina**, I was born in St. Petersburg, and since 2014, I have been living in Seattle. I work at Seattle Fashion Week "
+    },
+    {
+      "id": "23e9f5789c99500a",
+      "generator": "Qwen3.5-122B-A10B-FP8-fix",
+      "lang": "other",
+      "length": 2479,
+      "url": "http://sewing.patternreview.com/cgi-bin/patterns/sewingpatterns.pl?patternid=1401",
+      "score": -3.1154,
+      "excerpt": "## Шаблоны › Loes Hinse Designs › Топы › 5205 Топ с вырезом лодочкой   ###  Loes Hinse Designs 5205 Топ с вырезом лодочкой      ---   | Loes Hinse Designs Топ с вырезом лодочкой 5205 Loes Hinse Designs Топ с вырезом лодочкой 5205 Схема выкройки |   #### Категория: Топы     Топ с вырезом лодочкой Loes Hinse Design, модель № 5205, мультиразмерная — от Petite до Plus   |  **Описание:** Полуреглан. Вид А с вырезом лодочкой. Вид В с воротником-стойкой"
+    }
+  ]
+}

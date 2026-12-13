@@ -1,0 +1,23 @@
+{
+  "release_url": "https://github.com/ArseniyVarlamov/cu-nlp-slop-detector/releases/tag/v1.0-weights",
+  "assets": [
+    {
+      "filename": "tabular_meta_weights.tar.gz",
+      "url": "https://github.com/ArseniyVarlamov/cu-nlp-slop-detector/releases/download/v1.0-weights/tabular_meta_weights.tar.gz",
+      "check_path": "meta_ensemble.pkl",
+      "sha256": "5fd1d7001f163d657a3d78e705bc9a838ae0845481e9c9d8146548d76535b1e2"
+    },
+    {
+      "filename": "bge_m3_fold0.tar",
+      "url": "https://github.com/ArseniyVarlamov/cu-nlp-slop-detector/releases/download/v1.0-weights/bge_m3_fold0.tar",
+      "check_path": "bge_m3_fold0/classifier_head.pt",
+      "sha256": "5f4a6dd411af3631eb48fd294210c29b14f0ff8c2a17015cee3759d6e7b7e766"
+    },
+    {
+      "filename": "bge_m3_fold2.tar",
+      "url": "https://github.com/ArseniyVarlamov/cu-nlp-slop-detector/releases/download/v1.0-weights/bge_m3_fold2.tar",
+      "check_path": "bge_m3_fold2/classifier_head.pt",
+      "sha256": "d538cc4e1e369bcd31438b11bf8d8b50486edfde8355eba0b5d1da9d99db2fa8"
+    }
+  ]
+}

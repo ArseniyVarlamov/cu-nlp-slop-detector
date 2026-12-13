@@ -1,0 +1,247 @@
+{
+  "synthetic_before": {
+    "dataset": "synthetic_before_remediation",
+    "n": 2375,
+    "n_llm": 1089,
+    "llm_share": 0.45852631578947367,
+    "feature_stats": {
+      "log_len": {
+        "human": 7.620477193994947,
+        "llm": 7.36570279663389,
+        "single_feat_roc_auc": 0.3610243535310692
+      },
+      "has_md_header": {
+        "human": 0.33981337480559876,
+        "llm": 0.4921946740128558,
+        "single_feat_roc_auc": 0.5761906496036285
+      },
+      "has_bold": {
+        "human": 0.0038880248833592537,
+        "llm": 0.22497704315886133,
+        "single_feat_roc_auc": 0.610544509137751
+      },
+      "has_bullet": {
+        "human": 0.13063763608087092,
+        "llm": 0.21671258034894397,
+        "single_feat_roc_auc": 0.5430374721340365
+      },
+      "has_emdash": {
+        "human": 0.24416796267496113,
+        "llm": 0.23415977961432508,
+        "single_feat_roc_auc": 0.494995908469682
+      },
+      "is_ru": {
+        "human": 0.4556765163297045,
+        "llm": 0.44811753902662993,
+        "single_feat_roc_auc": 0.4962205113484627
+      },
+      "is_other": {
+        "human": 0.0,
+        "llm": 0.0,
+        "single_feat_roc_auc": 0.5
+      },
+      "newline_density": {
+        "human": 12.425094181417958,
+        "llm": 7.8726099696435226,
+        "single_feat_roc_auc": 0.3383167172931064
+      }
+    },
+    "auc_lr_length_only": 0.638261235285129,
+    "auc_gb_length_only": 0.65639928194714,
+    "auc_lr_markdown_only": 0.8051471165779097,
+    "auc_gb_markdown_only": 0.8442312278732469,
+    "auc_lr_all_surface_metadata": 0.8465183433372321,
+    "auc_gb_all_surface_metadata": 0.9090955504429278,
+    "auc_lr_all_plus_emdash": 0.8462384341077964,
+    "auc_gb_all_plus_emdash": 0.9092529993844853
+  },
+  "synthetic_corpus": {
+    "dataset": "synthetic_after_remediation",
+    "n": 2375,
+    "n_llm": 1089,
+    "llm_share": 0.45852631578947367,
+    "feature_stats": {
+      "log_len": {
+        "human": 7.261004411615471,
+        "llm": 7.363853973600554,
+        "single_feat_roc_auc": 0.554948966549419
+      },
+      "has_md_header": {
+        "human": 0.4953343701399689,
+        "llm": 0.5105601469237833,
+        "single_feat_roc_auc": 0.5076128883919072
+      },
+      "has_bold": {
+        "human": 0.17651632970451012,
+        "llm": 0.17263544536271808,
+        "single_feat_roc_auc": 0.498059557829104
+      },
+      "has_bullet": {
+        "human": 0.048989113530326596,
+        "llm": 0.1386593204775023,
+        "single_feat_roc_auc": 0.5448351034735879
+      },
+      "has_emdash": {
+        "human": 0.20373250388802489,
+        "llm": 0.23415977961432508,
+        "single_feat_roc_auc": 0.5152136378631501
+      },
+      "is_ru": {
+        "human": 0.4556765163297045,
+        "llm": 0.44811753902662993,
+        "single_feat_roc_auc": 0.4962205113484627
+      },
+      "is_other": {
+        "human": 0.0,
+        "llm": 0.0,
+        "single_feat_roc_auc": 0.5
+      },
+      "newline_density": {
+        "human": 5.592641879745639,
+        "llm": 8.202841453076307,
+        "single_feat_roc_auc": 0.5861799102291114
+      }
+    },
+    "auc_lr_length_only": 0.5548918422168811,
+    "auc_gb_length_only": 0.5492111843730676,
+    "auc_lr_markdown_only": 0.6227119919683188,
+    "auc_gb_markdown_only": 0.713167301460812,
+    "auc_lr_all_surface_metadata": 0.6483833099837623,
+    "auc_gb_all_surface_metadata": 0.7944288066584121,
+    "auc_lr_all_plus_emdash": 0.6497742874810597,
+    "auc_gb_all_plus_emdash": 0.792175251739793
+  },
+  "public_parquet": {
+    "dataset": "public_parquet",
+    "n": 4113,
+    "n_llm": 993,
+    "llm_share": 0.2414296134208607,
+    "feature_stats": {
+      "log_len": {
+        "human": 6.862198050218777,
+        "llm": 7.910785376293338,
+        "single_feat_roc_auc": 0.7306667505874455
+      },
+      "has_md_header": {
+        "human": 0.7525641025641026,
+        "llm": 0.6858006042296072,
+        "single_feat_roc_auc": 0.4666182508327523
+      },
+      "has_bold": {
+        "human": 0.32884615384615384,
+        "llm": 0.3544813695871098,
+        "single_feat_roc_auc": 0.512817607870478
+      },
+      "has_bullet": {
+        "human": 0.18333333333333332,
+        "llm": 0.256797583081571,
+        "single_feat_roc_auc": 0.5367321248741188
+      },
+      "has_emdash": {
+        "human": 0.0891025641025641,
+        "llm": 0.2769385699899295,
+        "single_feat_roc_auc": 0.5939180029436827
+      },
+      "is_ru": {
+        "human": 0.191025641025641,
+        "llm": 0.4209466263846928,
+        "single_feat_roc_auc": 0.6149604926795259
+      },
+      "is_other": {
+        "human": 0.07115384615384615,
+        "llm": 0.013091641490433032,
+        "single_feat_roc_auc": 0.4709688976682934
+      },
+      "newline_density": {
+        "human": 30.571687550317684,
+        "llm": 15.439183401230357,
+        "single_feat_roc_auc": 0.2786111756655563
+      }
+    },
+    "auc_lr_length_only": 0.7305623337723035,
+    "auc_gb_length_only": 0.7485983616081804,
+    "auc_lr_markdown_only": 0.7442785395202312,
+    "auc_gb_markdown_only": 0.7444312107831745,
+    "auc_lr_all_surface_metadata": 0.8062737237586179,
+    "auc_gb_all_surface_metadata": 0.8550944754305781,
+    "auc_lr_all_plus_emdash": 0.8108580576858524,
+    "auc_gb_all_plus_emdash": 0.8590547292586567
+  },
+  "split_counts": {
+    "0": {
+      "test": 194,
+      "train": 901,
+      "val": 191
+    },
+    "1": {
+      "test": 169,
+      "train": 762,
+      "val": 158
+    }
+  },
+  "generator_counts": {
+    "human": 1286,
+    "nemotron-3.5-lightning": 392,
+    "qwen25-7b-instruct": 250,
+    "llama-3.2-3b-instruct": 247,
+    "gemma-2-2b-it": 200
+  },
+  "family_counts": {
+    "human": 1286,
+    "nvidia-nemotron": 392,
+    "qwen": 250,
+    "llama": 247,
+    "gemma": 200
+  },
+  "gen_type_counts": {
+    "human_original": 1286,
+    "continuation": 274,
+    "summary": 273,
+    "rewrite": 271,
+    "from_topic": 271
+  },
+  "lang_x_label": {
+    "0": {
+      "en": 700,
+      "ru": 586
+    },
+    "1": {
+      "en": 601,
+      "ru": 488
+    }
+  },
+  "length_by_label": {
+    "count": {
+      "0": 1286.0,
+      "1": 1089.0
+    },
+    "mean": {
+      "0": 1656.0746500777605,
+      "1": 1824.2130394857668
+    },
+    "std": {
+      "0": 892.3201815969904,
+      "1": 945.7999787444758
+    },
+    "min": {
+      "0": 332.0,
+      "1": 281.0
+    },
+    "25%": {
+      "0": 959.0,
+      "1": 1084.0
+    },
+    "50%": {
+      "0": 1543.5,
+      "1": 1730.0
+    },
+    "75%": {
+      "0": 2131.5,
+      "1": 2309.0
+    },
+    "max": {
+      "0": 4517.0,
+      "1": 5979.0
+    }
+  }
+}

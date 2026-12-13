@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+weights/
+weights_archives/
+catboost_info/
+sample_pred.csv
+predictions.csv
+starter/public.parquet
+.env
